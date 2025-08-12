@@ -1,0 +1,1034 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-image: url('../potos/download.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    background-size: cover
+}
+
+.topbar {
+     background-color: transparent;
+    padding: 10px;
+}
+
+
+
+.d-ib {
+    display: inline-block;
+}
+
+
+.container {
+    margin: 0 auto;
+    width: 1320px;
+    position: relative;
+
+}
+
+.bgbox{
+    padding: 10px;
+   background-color: rgb(191, 189, 189);
+}
+
+.bg {
+    background-color: rgb(191, 189, 189);
+    padding: 10px 0px 10px 10px;
+}
+
+
+.adv {
+    width: 300px;
+}
+
+.topbar .space {
+    width: 924px;
+   
+}
+
+.space {
+    width: 100px;
+    padding: 0px;
+}
+
+
+.btn {
+    /* width: 100px; */
+    background-color: transparent;
+    border: none;
+}
+
+
+
+
+.space1 {
+    width: 567px;
+    height: 15px;
+    background-color: transparent;
+}
+
+
+.logo {
+    width: 250px;
+    font-size: 100px;
+    margin-top: -25px;
+    height: 10px;
+}
+
+
+.logo img {
+    width: 190PX;
+    cursor: pointer;
+}
+
+
+.search {
+    border: 1px solid black;
+    border-radius: 5px;
+    /* width: 300px;
+   height: 30px; */
+}
+
+
+input {
+    width: 300px;
+    height: 25px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+
+.bt2 {
+    width: 105px;
+    height: 30px;
+    border: 2px solid black;
+    border-radius: 3px;
+    cursor: pointer;
+      
+}
+
+
+.icone {
+    margin-left: auto;
+}
+
+
+.box11 {
+    background-color: rgb(34, 81, 17);
+    padding: 13px;
+    border-radius: 8px;
+    color:black;
+    cursor: pointer;
+}
+
+
+.box14{
+    cursor: pointer;
+}
+
+
+.op {
+    width: 5px;
+}
+
+
+.B1 {
+    margin: 10PX;
+}
+
+
+.header {
+    padding: 30px;
+    background-image: url('../potos/oo.jpeg');
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 20px;
+    text-align: center;
+    text-transform: initial;
+    font-size: 30px;
+    width: 350px;
+   color: white;
+    
+}
+
+
+.top {
+    margin-top: 50px;
+}
+
+
+.bg2 {
+    background-color: rgb(255, 255, 255);
+    background-color: rgb(191, 189, 189);
+    cursor: pointer;
+     color:black;
+}
+
+
+.font li {
+    display: inline-block;
+}
+
+
+.space2 {
+    width: 834px;
+}
+
+
+.selection select {
+    border: none;
+}
+
+
+.selection {
+    border: 1px solid black;
+}
+
+
+.itam {
+    width: 1320px;
+    background-color: black;
+}
+
+
+.box1 {
+    width: 317px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 10px;
+    color:black;
+}
+
+
+.m3 {
+    text-decoration: line-through;
+    margin-right: 20px;
+}
+
+
+.mt {
+    margin-top: 10px;
+
+}
+
+
+.box1 .poto {
+    width: 100%;
+ 
+    border-radius: 10px;
+    overflow: hidden;
+   color:black;
+}
+
+.box13{
+    cursor: pointer;
+}
+
+p.uline{
+    text-decoration: line-through;
+}
+
+.black {
+    color: black;
+}
+
+
+.star {
+    color: rgb(255, 204, 0);
+}
+
+
+.star span {
+    color: block;
+}
+
+
+.poto img {
+    display: inline-block;
+    height: 200px;
+    margin-left: 26px;
+    padding: 30px;
+    text-align: center;
+
+}
+
+
+.wo {
+    position: absolute;
+    top: 200px;
+    left: 23px;
+    background-color: rgb(247, 44, 44);
+    border-radius: 5px;
+    padding: 5px 14px 5px 10px;
+
+}
+
+
+.vo {
+    position: absolute;
+    top: 237px;
+    left: 23px;
+    background-color: rgb(93, 229, 93);
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+
+.wo1 {
+    position: absolute;
+    top: 200px;
+    left: 680px;
+    background-color: rgb(247, 44, 44);
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+
+.wo2 {
+    position: absolute;
+    top: 200px;
+    left: 1014px;
+    background-color: rgb(247, 44, 44);
+    border-radius: 5px;
+    padding: 5px 14px 5px 10px;
+
+}
+
+
+.vo2 {
+    position: absolute;
+    top: 237px;
+    left: 1014px;
+    background-color: rgb(93, 229, 93);
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+
+.vo3 {
+    position: absolute;
+    top: 530px;
+    left: 23px;
+    background-color: rgb(93, 229, 93);
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+
+.wo4 {
+    position: absolute;
+    top: 530px;
+    left: 352px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+
+.wo5 {
+    position: absolute;
+    top: 530px;
+    left: 683px;
+    background-color: rgb(247, 44, 44);
+    border-radius: 5px;
+    padding: 5px 14px 5px 10px;
+
+}
+
+
+.vo5 {
+    position: absolute;
+    top: 565px;
+    left: 684px;
+    background-color: rgb(93, 229, 93);
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+}
+
+
+.vo6 {
+    position: absolute;
+    top: 530px;
+    left: 1014px;
+    background-color: rgb(247, 44, 44);
+    border-radius: 5px;
+    padding: 5px 14px 5px 10px;
+
+}
+
+
+
+.m2 {
+    margin-left: 250px;
+    background-color: green;
+    color: white;
+
+}
+
+
+.abts {
+    text-align: center;
+}
+
+
+.abts button {
+    border: 1px solid black;
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+button.arro {
+    background-color: rgb(255, 0, 0);
+}
+
+.bt {
+    background-color: rgb(2, 199, 2);
+}
+
+
+.box1 .p1 {
+    height: 300px;
+}
+
+.f-space {
+    width: 546px;
+}
+
+footer {
+    background-color: rgb(191, 189, 189);
+    padding: 7px;
+}
+
+.cart {
+    padding: 30px;
+}
+
+.cart h1 {
+    font-size: 45px;
+     background-color: rgba(5, 169, 10, 0.427);
+     width: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    
+   
+}
+
+.cart p {
+    font-weight: 800;
+}
+
+.font-1 {
+    font-size: 25px;
+    
+}
+
+.red {
+    background-color: red;
+}
+
+.pd {
+    text-align: center;
+}
+
+.lb1 {
+    width: 220px;
+    height: 55px;
+    background-color: rgb(191, 189, 189);
+    padding: 15px;
+}
+
+.lb2 h2 {
+    width: 220px;
+    height: 55px;
+    background-color: rgb(191, 189, 189);
+    padding: 15px;
+}
+
+.lb3 h2 {
+    width: 220px;
+    height: 55px;
+    background-color: rgb(191, 189, 189);
+    padding: 15px;
+}
+
+.lb4 h2 {
+    width: 220px;
+    height: 55px;
+    background-color: rgb(191, 189, 189);
+    padding: 15px;
+}
+
+.lb5 h2 {
+    width: 220px;
+    height: 55px;
+    background-color: rgb(191, 189, 189);
+    padding: 15px;
+}
+
+.lb6 h2 {
+    width: 220px;
+    height: 55px;
+    background-color: rgb(191, 189, 189);
+    padding: 15px;
+}
+
+
+
+.lb7 {
+    width: 220px;
+    height: 55px;
+    margin-top: 10px;
+    padding: 15px;
+
+}
+
+.lb7 img {
+    height: 50px;
+
+}
+
+.lb8 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb9 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb10 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb10 span {
+    background-color: rgb(42, 185, 45);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+.lb11 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb11 button {
+    background-color: rgb(42, 185, 45);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+.lb12 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+
+
+.lb13 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb13 img {
+    height: 50px;
+
+}
+
+.lb14 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb15 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb16 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb16 span {
+    background-color: rgb(42, 185, 45);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+
+.lb17 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb17 button {
+    background-color: rgb(42, 185, 45);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+.lb18 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+
+
+
+
+.lb19 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb19 img {
+    height: 50px;
+}
+
+.lb20 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb21 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb22 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb22 span {
+    background-color: rgb(255, 0, 0);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+
+.lb23 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb23 button {
+    background-color: rgb(0, 0, 0);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+.lb24 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+
+.lb25 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb25 img {
+    height: 50px;
+
+}
+
+.lb26 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb27 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+
+}
+
+.lb28 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb28 span {
+    background-color: rgb(42, 185, 45);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+
+.lb29 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+.lb29 button {
+    background-color: rgb(42, 185, 45);
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+}
+
+.lb30 {
+    width: 220px;
+    height: 55px;
+
+    padding: 15px;
+}
+
+/* .mainbox4{
+    width: 1320px;
+    background-color: rgb(255, 255, 255);
+    height: 600px;
+} */
+
+.shopping{
+    width: 850px;
+    /* height: 600px; */
+   
+}
+
+.listbox{
+    width: 466px;
+    margin-bottom: 110px;
+    border-radius: 10px;
+    border: 1px solid black;
+    /* height: 800px; */
+    float: right;
+    background-color: #e3e3e357;
+}
+.hdr{
+    background-color: rgb(243, 177, 177);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: rgb(156, 11, 11);
+}
+
+.allitam{
+    width: 850px;
+    border-top: 1px solid black;
+    background-color: rgba(255, 255, 255, 0.129);
+    margin-top: 10px;
+}
+.allitam .img{
+    width: 200px;
+   
+  
+}
+.allitam .itamname {
+    width: 249px;
+   
+  
+}
+
+.img9{
+    height: 100px;
+padding: 10px;
+margin-left: 40px;
+}
+
+.but1 {
+    margin-top: 35px;
+}
+
+.itamname h3{
+    padding: 10px;
+}
+
+.money p{
+    margin-top: 35px;
+}
+.allitam .number{
+    width: 189px;
+   
+  
+}
+.allitam .money{
+    width: 200px;
+  
+  
+}
+
+
+.bomm{
+    background-color:green;
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    color: white;
+}
+
+.sp{
+    width: 442px;
+}
+
+.btunn{
+    background-color:rgb(0, 0, 0);
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    color: aliceblue;
+}
+
+.hedd h1{
+    padding: 30px;
+}
+
+.in h3{
+    width: 352px;
+   
+    padding: 5px;
+    margin-left: 10px;
+}
+
+.pq{
+    padding: 5px;
+    
+}
+
+
+.listt{
+    width: 426px;
+    border: 1px solid black;
+    border-bottom: none; 
+}
+.ww{
+     width: 426px;
+    margin-left: 16px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.bto{
+      width: 426px;
+    margin-left: 16px;
+    
+    border-radius: 16px;
+    height: 58px;
+    margin-top: 10px;
+    background-color: green;
+    color: white;
+    font-size: 17px;
+}
+
+.ab{
+    margin-right: 177px;
+}
+
+.inspec{
+       width: 426px;
+    margin-left: 16px;
+    border-radius: 16px;
+    height: 58px;
+    margin-top: 10px;
+    padding: 3px;
+    
+}
+
+.pp{
+    color: green;
+}
+
+.promo{
+    width: 426px;
+  margin-left: 18px;
+}
+
+.inpo{
+      width: 426px;
+    margin-left: 16px;
+    border-radius: 16px;
+    height: 58px;
+    margin-top: 10px;
+    padding: 3px;
+    border: 1px solid black;
+    font-size: 22px;
+    text-align: center;
+}
+
+.redeem {
+       width: 426px;
+    margin-left: 16px;
+    border-radius: 16px;
+    height: 58px;
+    margin-top: 10px;
+    padding: 3px;
+    border: 1px solid black;
+    font-size: 22px;
+    text-align: center;
+    background-color: transparent;
+}
+
+
+
+
+.bag button{
+    margin-top: -20px;
+   margin-left: 1628px;
+    width: 145px;
+    height: 46px;
+    font-size: 24px;
+    background-color: rgb(32, 32, 50);
+    color: white;
+}
+
+
+.fut{
+    padding: 10px;
+    margin-left: 16px;
+}
+
+.heddd{
+    text-align: center;
+}
+
+.hed22{
+       background-color: green;
+    padding: 5px;
+    margin-left: 15px;
+    border-radius: 10px;
+    color: white;
+    width: 200px;
+    clip-path: polygon(10% 0%, 90% 0%, 80% 50%, 90% 100%, 10% 100%, 20% 50%);
+}
+
+
+.big1{
+    width: 430px;
+    height: 400px;
+    background-color: rgb(0, 0, 0);
+    margin-top: 20px;
+     border-radius: 10px;
+     border: 3px solid white;
+}
+
+.inbox{
+    width: 400px;
+    height: 370px;
+   background-image: url('../potos/bgggg.jpg');
+    margin: 0px 15px;
+    margin-top: 15px;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+.imgg{
+    width: 100%;
+    height: 145px;
+    /* background-color: rgb(176, 177, 178);     */
+}
+
+.imgg img{
+   
+    height: 202px;
+    margin-left: 95px;
+    padding: 29px;
+    text-align: center;
+    margin-top: -22px;
+    margin-bottom: -64px;
+}
+
+.contentt{
+     width: 100%;
+    height: 143px;
+    /* background-color: rgb(109, 110, 111) */
+}
+
+.contento{
+    padding: 10px;
+    text-align: center;
+}
+
+.retingg{
+       width: 100%;
+    height: 77px;
+    /* background-color: rgb(166, 201, 236); */
+    text-align: center;
+    font-size: 22px;
+}
+
+.ret1{
+    color: rgb(255, 196, 0);
+}
+
+.big2{
+      width: 430px;
+    height: 400px;
+    background-color: rgb(255, 0, 0);
+    margin: 0px 15px;
+}
+
+.big3{
+      width: 430px;
+    height: 400px;
+    background-color: rgb(220, 189, 54);
+}

@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Qualities Demo';
+    src: url('QualitiesDemo-Regular.woff2') format('woff2'),
+        url('QualitiesDemo-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
